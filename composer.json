@@ -1,36 +1,36 @@
 {
-  "name": "sunnysideup/sortable_list_view",
-  "type": "silverstripe-vendormodule",
-  "description": "FINALLY! you can now sort your pages in the Silverstripe CMS Site Tree in a fast and efficient manner",
-  "keywords": [
-    "Silverstripe-CMS",
-    "CMS",
-    "Silverstripe",
-    "sort",
-    "sort order",
-    "sortoder",
-    "sitetree"
-  ],
-  "license": "BSD-3-Clause",
-  "authors": [
-    {
-      "name": "Nicolaas Francken",
-      "email": "modules@sunnysideup.co.nz",
-      "role": "lead developer"
-    }
-  ],
-  "require": {
-    "silverstripe/framework": "^4.0 || ^5.0",
-    "undefinedoffset/sortablegridfield": "*"
-  },
-  "extra": {
-    "installer-name": "sortable_list_view"
-  },
-  "autoload": {
-    "psr-4": {
-      "Sunnysideup\\SortableListView\\": "src/"
-    }
-  },
-  "minimum-stability": "dev",
-  "prefer-stable": true
+    "name": "sunnysideup/sortable_list_view",
+    "type": "silverstripe-vendormodule",
+    "description": "FINALLY! you can now sort your pages in the Silverstripe CMS Site Tree in a fast and efficient manner",
+    "keywords": [
+        "Silverstripe-CMS",
+        "CMS",
+        "Silverstripe",
+        "sort",
+        "sort order",
+        "sortoder",
+        "sitetree"
+    ],
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Nicolaas Francken",
+            "email": "modules@sunnysideup.co.nz",
+            "role": "lead developer"
+        }
+    ],
+    "require": {
+        "silverstripe/framework": "^4.0 || ^5.0",
+        "undefinedoffset/sortablegridfield": "*"
+    },
+    "extra": {
+        "installer-name": "sortable_list_view"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sunnysideup\\SortableListView\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
