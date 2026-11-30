@@ -21,6 +21,7 @@
   ],
   "require": {
     "silverstripe/framework": "^6.3.10",
+    "silverstripe/cms": "^6.0",
     "undefinedoffset/sortablegridfield": "^3.0"
   },
   "extra": {
