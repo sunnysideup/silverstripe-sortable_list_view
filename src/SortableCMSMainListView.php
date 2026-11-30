@@ -10,7 +10,7 @@ use UndefinedOffset\SortableGridField\Forms\GridFieldSortableRows;
 /**
  * Class \Sunnysideup\SortableListView\SortableCMSMainListView
  *
- * @property CMSMain|SortableCMSMainListView $owner
+ * @property \SilverStripe\CMS\Controllers\CMSMain|SortableCMSMainListView $owner
  */
 class SortableCMSMainListView extends Extension
 {
@@ -24,7 +24,7 @@ class SortableCMSMainListView extends Extension
                     return;
                 }
                 $config = $field->getConfig();
-                $config->addComponent(new GridFieldSortableRows('Sort'));
+                $config->addComponent(GridFieldSortableRows::create('Sort'));
             }
         }
     }
