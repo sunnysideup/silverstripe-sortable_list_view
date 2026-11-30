@@ -24,7 +24,7 @@ class SortableCMSMainListView extends Extension
                     return;
                 }
                 $config = $field->getConfig();
-                $config->addComponent(new GridFieldSortableRows('Sort'));
+                $config->addComponent(GridFieldSortableRows::create('Sort'));
             }
         }
     }
