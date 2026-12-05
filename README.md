@@ -8,13 +8,9 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/sortable_list_view/d/monthly)](https://packagist.org/packages/sunnysideup/sortable_list_view)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/sortable_list_view/classes.xhtml)
+This module makes the main list view of pages (the alternative view to SiteTree) sortable.
 
 
 ## Requirements
